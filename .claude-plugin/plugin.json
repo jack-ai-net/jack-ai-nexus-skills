@@ -1,0 +1,12 @@
+{
+  "name": "jack-ai-nexus-skills",
+  "version": "0.1.0",
+  "description": "Expert customer help for JackAI Nexus — setup, channels, AI assistant, leads, MCP integrations.",
+  "author": {
+    "name": "JackAI",
+    "email": "info@jack-ai.net"
+  },
+  "homepage": "https://nexus.jack-ai.net",
+  "repository": "https://github.com/jack-ai-net/jack-ai-nexus-skills",
+  "license": "MIT"
+}
